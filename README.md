@@ -476,6 +476,5 @@ For detailed deployment instructions, see [PROJECT_GUIDE.md - Deployment](PROJEC
 - Movie data from TMDB and IMDb
 - Built with Django, scikit-learn, pandas
 - UI inspired by modern design principles
-- Community contributions and feedback
 
 ---
