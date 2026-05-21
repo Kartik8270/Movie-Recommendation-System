@@ -4,10 +4,9 @@
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
 [![Django](https://img.shields.io/badge/Django-6.0-green.svg)](https://djangoproject.com/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 
 ---
-
 ![Logo Image](./assets/images-for-readme/Logo.png)
 
 ---
@@ -24,8 +23,7 @@
 - [API Reference](#-api-reference)
 - [Configuration](#-configuration)
 - [Documentation](#-documentation)
-- [Contributing](#-contributing)
-- [License](#-license)
+
 
 ---
 
@@ -437,42 +435,6 @@ For detailed deployment instructions, see [PROJECT_GUIDE.md - Deployment](PROJEC
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome! Here's how:
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-### Guidelines
-
-- Follow PEP 8 style guide
-- Add tests for new features
-- Update documentation
-- Keep commits focused and descriptive
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🆘 Support
-
-Need help? Here are your options:
-
-- 📖 **Documentation**: Check [PROJECT_GUIDE.md](PROJECT_GUIDE.md) for detailed guides
-- 🎓 **Training Help**: See [training/guide.md](training/guide.md) for model training
-- 🐛 **Issues**: [Open an issue](https://github.com/yourusername/movie-recommendation-system/issues) on GitHub
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/yourusername/movie-recommendation-system/discussions)
-
----
-
 ## 🎯 Roadmap
 
 ### Version 2.1 (Planned)
@@ -517,13 +479,3 @@ Need help? Here are your options:
 - Community contributions and feedback
 
 ---
-
-<div align="center">
-
-**Made with ❤️ for movie lovers and developers**
-
-[⭐ Star this repo](https://github.com/yourusername/movie-recommendation-system) •
-[🐛 Report Bug](https://github.com/yourusername/movie-recommendation-system/issues) •
-[💡 Request Feature](https://github.com/yourusername/movie-recommendation-system/issues)
-
-</div>
